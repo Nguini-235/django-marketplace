@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>la boutique de dosctring</title>
+</head>
+<body>
+    <a href="{% url 'index' %}">
+<h1>Bienvenue dans la superbe boutique de docstring</h1>
+</a>
+<a href="{{get_absolute_url}}">Voir l'article du jour sur dosctring</a>
+    {% block content %}
+
+    {% endblock %}
+
+</body>
+</html>
